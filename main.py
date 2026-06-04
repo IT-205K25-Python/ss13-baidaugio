@@ -66,6 +66,9 @@ while True:
                 if(staff_list[i]['id'] == id_delete):
                     del staff_list[i]['id']
                     print(f"Đã xóa nhân viên ID {id_delete} thành công!")
+                    break
+
+            print("Không tìm thấy nhân viên để xóa!")
         case 4:
             print("Thoát chương trình")
             break
